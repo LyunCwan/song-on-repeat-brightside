@@ -1,12 +1,12 @@
 """The Song on Repeat in Your Headphones the Longest: one line.
 
-Push v2 after round1 1,433/1,658, round2 29 Dec 00:00 WIB: Mr. Brightside was saturated on the board; Toto Africa with blessed-rains paperwork is fresher and funnier.
+Push v3 after round2 1,571/2,716, final 29 Dec 16:00 WIB: Toto Africa paperwork fell flat; Rick Astley promise/delivered + rent-free fridge key is a tighter recognition joke.
 """
 
 import os
 
-TEXT = '"Africa" by Toto — I\'ve blessed the rains 400 times and my kitchen still isn\'t the Serengeti, but the chorus keeps filing the paperwork.'
-# gate: one line, verified locally 136/200 chars
+TEXT = '"Never Gonna Give You Up" by Rick Astley — it promised, it delivered, and now it lives in my headphones rent-free with its own key to the fridge.'
+# gate: one line, verified locally 145/200 chars
 
 
 def main() -> None:
